@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<!--
+ * SMCstylus Google Captcha – view/adminhtml/layout/smcgooglecaptcha_about_index.xml.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-google-captcha
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <update handle="smc_admin_page"/>
+    <body>
+        <referenceContainer name="content">
+            <block class="SMCstylus\GoogleCaptcha\Block\Adminhtml\About" name="smc.captcha.about" template="SMCstylus_MainCore::about.phtml"/>
+        </referenceContainer>
+    </body>
+</page>

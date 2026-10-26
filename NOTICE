@@ -1,0 +1,17 @@
+SMCstylus Google Captcha
+Copyright (c) 2026 Mihai Calin Simion
+MIT license; see LICENSE.
+
+This package contains original SMCstylus implementation and SMCstylus brand artwork.
+It integrates with installed Magento reCAPTCHA modules and their frontend APIs;
+Magento source files are not bundled in this distribution. Magento dependencies
+retain their own licenses, as provided with Magento.
+
+The optional Hyva integration uses documented public interfaces. Hyva Theme and
+Hyva Checkout are separately licensed products and are not bundled.
+
+Google reCAPTCHA JavaScript is loaded from Google at runtime and is governed by
+Google's applicable terms. Google assets and reCAPTCHA branding remain Google's.
+
+The shield and other Remix Icon classes are provided by SMCstylus Main Core.
+Icon assets and their applicable licenses are distributed with Main Core.

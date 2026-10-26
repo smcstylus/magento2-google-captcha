@@ -1,0 +1,30 @@
+<?xml version="1.0" ?>
+<!--
+ * SMCstylus Google Captcha – etc/csp_whitelist.xml.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-google-captcha
+-->
+<csp_whitelist xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Csp:etc/csp_whitelist.xsd">
+    <policies>
+        <policy id="script-src">
+            <values>
+                <value id="smc-recaptcha" type="host">https://www.google.com/recaptcha/</value>
+                <value id="smc-recaptcha-static" type="host">https://www.gstatic.com/recaptcha/</value>
+            </values>
+        </policy>
+        <policy id="frame-src">
+            <values>
+                <value id="smc-recaptcha-frame" type="host">https://www.google.com/recaptcha/</value>
+                <value id="smc-recaptcha-frame-alt" type="host">https://recaptcha.google.com/recaptcha/</value>
+            </values>
+        </policy>
+        <policy id="connect-src">
+            <values>
+                <value id="smc-recaptcha-connect" type="host">https://www.google.com/recaptcha/</value>
+            </values>
+        </policy>
+    </policies>
+</csp_whitelist>

@@ -1,0 +1,68 @@
+{
+  "name": "smcstylus/module-google-captcha",
+  "description": "Google reCAPTCHA protection for Magento forms, checkout and custom endpoints.",
+  "type": "magento2-module",
+  "version": "1.0.1",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1 <8.5",
+    "magento/framework": "^103.0",
+    "smcstylus/module-main-core": ">=1.8.4",
+    "magento/module-re-captcha-customer": "*",
+    "magento/module-re-captcha-contact": "*",
+    "magento/module-re-captcha-newsletter": "*",
+    "magento/module-re-captcha-review": "*",
+    "magento/module-re-captcha-checkout": "*",
+    "magento/module-re-captcha-webapi-rest": "*",
+    "magento/module-re-captcha-webapi-graph-ql": "*",
+    "magento/module-re-captcha-version-2-checkbox": "*",
+    "magento/module-re-captcha-version-2-invisible": "*",
+    "magento/module-re-captcha-version-3-invisible": "*"
+  },
+  "autoload": {
+    "files": [
+      "registration.php"
+    ],
+    "psr-4": {
+      "SMCstylus\\GoogleCaptcha\\": ""
+    }
+  },
+  "homepage": "https://github.com/smcstylus/magento2-google-captcha",
+  "support": {
+    "issues": "https://github.com/smcstylus/magento2-google-captcha/issues",
+    "source": "https://github.com/smcstylus/magento2-google-captcha"
+  },
+  "extra": {
+    "smcstylus": {
+      "release_date": "2026-10-26",
+      "magento": {
+        "min": "2.4.6",
+        "maxTested": "2.4.6-p15",
+        "edition": [
+          "CE",
+          "EE"
+        ]
+      },
+      "php": {
+        "min": "8.1",
+        "maxTested": "8.1"
+      },
+      "requires": [
+        "SMCstylus_MainCore>=1.8.4"
+      ],
+      "urls": {
+        "repository": "https://github.com/smcstylus/magento2-google-captcha",
+        "docs": "https://github.com/smcstylus/magento2-google-captcha#readme",
+        "changelog": "https://github.com/smcstylus/magento2-google-captcha/blob/main/CHANGELOG.md"
+      },
+      "icon_class": "ri-robot-2-line"
+    }
+  },
+  "authors": [
+    {
+      "name": "Mihai Calin Simion",
+      "email": "simion.mihai.calin@gmail.com",
+      "homepage": "https://smcstylus.com"
+    }
+  ]
+}

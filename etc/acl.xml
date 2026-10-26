@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<!--
+ * SMCstylus Google Captcha – etc/acl.xml.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-google-captcha
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Acl/etc/acl.xsd">
+    <acl>
+        <resources>
+            <resource id="Magento_Backend::admin">
+                <resource id="SMCstylus_MainCore::root">
+                    <resource id="SMCstylus_GoogleCaptcha::root" title="Google Captcha" sortOrder="245">
+                        <resource id="SMCstylus_GoogleCaptcha::config" title="Settings" sortOrder="10"/>
+                        <resource id="SMCstylus_GoogleCaptcha::help" title="Help" sortOrder="20"/>
+                        <resource id="SMCstylus_GoogleCaptcha::about" title="About" sortOrder="30"/>
+                    </resource>
+                </resource>
+            </resource>
+        </resources>
+    </acl>
+</config>

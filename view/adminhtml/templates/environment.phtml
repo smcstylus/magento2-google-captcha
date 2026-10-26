@@ -1,0 +1,17 @@
+<?php
+/**
+ * SMCstylus Google Captcha – non-production configuration warning.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-google-captcha
+ */
+/** @var \SMCstylus\GoogleCaptcha\Block\Adminhtml\Environment $block */
+?>
+<?php if ($block->visible()): ?>
+<div class="message message-warning" role="status">
+    <?= $block->escapeHtml(__('Non-production environment detected. Disable Google Captcha if you are not testing protection. For reCAPTCHA tests, use dedicated keys authorized for this hostname.')) ?>
+    <a href="#smc_google_captcha_general_enabled"><?= $block->escapeHtml(__('Enable Google Captcha')) ?></a>
+</div>
+<?php endif; ?>

@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<!--
+ * SMCstylus Google Captcha – etc/adminhtml/menu.xml.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-google-captcha
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="SMCstylus_GoogleCaptcha::section" title="Google Captcha" module="SMCstylus_GoogleCaptcha" parent="SMCstylus_MainCore::root" sortOrder="245" resource="Magento_Backend::admin"/>
+        <add id="SMCstylus_GoogleCaptcha::config" title="Settings" module="SMCstylus_GoogleCaptcha" parent="SMCstylus_GoogleCaptcha::section" sortOrder="10" action="adminhtml/system_config/edit/section/smc_google_captcha" resource="SMCstylus_GoogleCaptcha::config"/>
+        <add id="SMCstylus_GoogleCaptcha::help" title="Help" module="SMCstylus_GoogleCaptcha" parent="SMCstylus_GoogleCaptcha::section" sortOrder="20" action="smcgooglecaptcha/help/index" resource="SMCstylus_GoogleCaptcha::help"/>
+        <add id="SMCstylus_GoogleCaptcha::about" title="About" module="SMCstylus_GoogleCaptcha" parent="SMCstylus_GoogleCaptcha::section" sortOrder="30" action="smcgooglecaptcha/about/index" resource="SMCstylus_GoogleCaptcha::about"/>
+    </menu>
+</config>

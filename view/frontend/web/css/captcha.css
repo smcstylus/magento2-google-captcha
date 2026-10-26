@@ -1,0 +1,36 @@
+/**
+ * SMCstylus Google Captcha – local error indicator.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-google-captcha
+ */
+.smc-captcha-error,
+.smc-captcha-local {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 12px 0;
+    padding: 12px 16px;
+    max-width: 540px;
+    border: 1px solid #e8c9b3;
+    border-radius: 6px;
+    background: #fff7ed;
+    color: #713f12;
+    font: 400 14px/1.5 system-ui, sans-serif;
+    text-align: start;
+}
+.smc-captcha-error::before,
+.smc-captcha-local::before {
+    content: "";
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    background: url('../images/captcha-error.svg') center / contain no-repeat;
+}
+.smc-captcha-error {
+    border-color: #dca68b;
+    font-weight: 500;
+}

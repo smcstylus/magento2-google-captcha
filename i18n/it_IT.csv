@@ -1,0 +1,112 @@
+Appearance and language,Aspetto e lingua
+"Authenticated customers are exempt. Guest carts remain protected, even when a customer owns another session.",I clienti autenticati sono esenti. I carrelli ospite rimangono protetti anche se il cliente ha un’altra sessione.
+Badge position,Posizione del badge
+Badge theme,Tema del badge
+Bottom left,In basso a sinistra
+Bottom right,In basso a destra
+Captcha version,Versione Captcha
+"Check key type, domain authorization, scope and browser CSP/network errors. Verify Google Cloud project ownership, billing and quota. A misconfigured key or unavailable Google service blocks protected actions. To recover, disable smc_google_captcha/general/enabled with bin/magento config:set and clean the config and full_page caches. Magento admin login is not modified.","Verifica tipo di chiave, domini, ambito ed errori CSP/rete. Controlla progetto Google Cloud, fatturazione e quota. Configurazioni errate o problemi Google bloccano le azioni protette. Per recuperare disattiva smc_google_captcha/general/enabled con bin/magento config:set e pulisci le cache config/full_page. L’accesso admin resta invariato."
+Checkbox size,Dimensione casella
+Checkout and retries,Checkout e nuovi tentativi
+Checkout uses native Magento reCAPTCHA integration and X-ReCaptcha. Both payment-information and direct cart-order APIs are checked. Each retry requires a fresh token. Customer authentication popups use the native AJAX integration. Custom checkout implementations must preserve the native integration or provide their own adapter.,Il checkout usa l’integrazione Magento nativa e X-ReCaptcha. Sono verificati payment-information e l’API diretta dell’ordine. Ogni tentativo richiede un nuovo token. Le finestre di accesso usano AJAX nativo. I checkout personalizzati devono mantenere l’integrazione o fornire un adattatore.
+"Checks success, errors, hostname, token age and v3 action and score. Google outages and quota errors fail closed.","Verifica risultato, errori, dominio, età del token, azione e punteggio v3. Problemi Google o di quota bloccano la richiesta."
+"Choose normal or compact checkbox size, light or dark theme and bottom-right, bottom-left or inline badge placement. Leave language empty for automatic selection, or enter a supported Google language code. The Google badge remains visible. Store View configuration can override inherited values.","Scegli casella normale/compatta, tema chiaro/scuro e badge in basso a destra, sinistra o nel modulo. Lingua vuota significa rilevamento automatico. Il badge Google rimane visibile. Le viste negozio possono sostituire i valori ereditati."
+Compact,Compatta
+Configuration value is too long.,Il valore configurato è troppo lungo.
+Contact form,Modulo di contatto
+"Create and manage keys in Google Cloud reCAPTCHA. Migrated v2/v3 keys continue to work with api.js and siteverify. Select the matching key type and authorize the exact storefront domains. The module stores secret keys encrypted and never returns them to the browser. Cloud-native assessments, Account Defense, Password Defense and Universal keys are separate APIs and are not implemented.","Gestisci le chiavi in Google Cloud reCAPTCHA. Le chiavi v2/v3 migrate funzionano con api.js e siteverify. Scegli il tipo adatto e autorizza i domini esatti. Le chiavi segrete sono cifrate e mai inviate al browser. Cloud-native assessments, Account Defense, Password Defense e chiavi Universal non sono implementati."
+Custom form CSS selectors,Selettori CSS dei moduli personalizzati
+Custom forms and APIs,Moduli personalizzati e API
+Custom request paths,Percorsi delle richieste personalizzate
+Customer login,Accesso cliente
+Customer registration,Registrazione cliente
+Dark,Scuro
+Edit customer account,Modifica account cliente
+Email a friend,Invia a un amico
+"Empty means automatic. Examples: en, ro, fr, de, it.","Vuoto significa automatico. Esempi: en, ro, fr, de, it."
+Enable Google Captcha,Attiva Google Captcha
+Enable only after both keys are configured. Missing keys or Google errors block protected submissions.,Attiva solo dopo aver configurato entrambe le chiavi. Chiavi mancanti o errori Google bloccano gli invii protetti.
+Encrypted at rest; never sent to the browser.,Cifrata a riposo; mai inviata al browser.
+Enter a Google language code or leave empty.,Inserisci un codice lingua Google o lascia vuoto.
+Enter one valid IPv4 or IPv6 address per line.,Inserisci un indirizzo IPv4 o IPv6 valido per riga.
+"Enter relative request paths, one per line, with optional * wildcards. Enter form CSS selectors separately to render widgets on custom forms, including dynamically inserted forms. Both the selector and server route must match. AJAX clients must submit g-recaptcha-response or X-ReCaptcha. The action for custom requests is smc_custom. GraphQL URL rules cover mutations, not catalog queries. Each protected mutation requires its own token.","Inserisci un percorso relativo per riga, eventualmente con *. I selettori CSS mostrano widget anche nei moduli dinamici. Configura sia il selettore sia la rotta protetta. AJAX invia g-recaptcha-response o X-ReCaptcha con azione smc_custom. Le regole GraphQL proteggono le mutazioni, non le query di catalogo. Ogni mutazione protetta richiede il proprio token."
+Error message,Messaggio di errore
+Forgot password,Password dimenticata
+Forms and checkout,Moduli e checkout
+From 0 to 1. Google recommends starting at 0.5 and tuning with real traffic.,Da 0 a 1. Google consiglia di iniziare da 0.5 e adattare in base al traffico reale.
+General settings,Impostazioni generali
+Google Captcha,Google Captcha
+Google Cloud and keys,Google Cloud e chiavi
+Google documentation,Documentazione Google
+"Google reCAPTCHA protection for Magento forms, checkout and custom endpoints.","Protezione Google reCAPTCHA per moduli Magento, checkout ed endpoint personalizzati."
+Google reCAPTCHA settings,Impostazioni Google reCAPTCHA
+Guests and IP exemptions,Visitatori ed eccezioni IP
+Guests only,Solo visitatori non autenticati
+Guests only exempts authenticated customers. Exact IPv4 and IPv6 addresses can be allowlisted. Do not allowlist a proxy address shared by all visitors. Client-supplied forwarded headers are not a trusted source of identity. A private no-store request resolves UI exemptions; server verification always makes its own decision.,L’opzione ospiti esenta i clienti autenticati. Puoi esentare indirizzi IPv4/IPv6 esatti. Non esentare un proxy condiviso e non fidarti delle intestazioni del client. Una richiesta privata senza cache determina la visualizzazione; il server decide autonomamente durante la verifica.
+IP whitelist,Elenco IP consentiti
+"Implementation reviewed against Google documentation on 2026-10-26: server verification, v3 actions and scores, invisible widgets, asynchronous loading, Classic key migration and quota failure behavior. Recheck Google documentation and billing before production rollout.","Documentazione Google verificata il 26/10/2026: verifica server, azioni e punteggi v3, widget invisibili, caricamento asincrono, migrazione Classic ed errori di quota. Ricontrolla documentazione e fatturazione prima della produzione."
+"Includes Magento RequireJS/Knockout and Hyva Theme renderers. Hyva Checkout uses its validation API and a server-side Main::placeOrder guard. Verification creates a short-lived, single-use approval bound to the current checkout session and quote. Direct APIs remain protected independently. Hyva adapters have contract tests; a complete Hyva installation must be acceptance-tested before production. Headless clients must generate fresh tokens with the documented action names.","Sono incluse integrazioni Magento RequireJS/Knockout e Hyva Theme. Hyva Checkout usa l’API di validazione e il controllo server Main::placeOrder. L’approvazione è temporanea, monouso e legata a sessione e carrello. Le API dirette restano protette. Gli adattatori Hyva hanno test di contratto; prova un’installazione Hyva completa prima della produzione. I client headless devono creare nuovi token con le azioni documentate."
+Includes native checkout and API validation. Other extensions need a matching custom route and frontend integration.,Include checkout nativo e verifica API. Altre estensioni richiedono una rotta personalizzata e un’integrazione frontend.
+Inline,Nel modulo
+Invalid configuration value.,Valore di configurazione non valido.
+Invalid protected form.,Modulo protetto non valido.
+Language,Lingua
+Light,Chiaro
+Minimum v3 score,Punteggio minimo v3
+"Native Magento validation for customer forms, newsletter, contact, reviews and order placement, plus custom routes and selectors.","Validazione Magento nativa per clienti, newsletter, contatti, recensioni e ordini, più rotte e selettori personalizzati."
+Newsletter subscription,Iscrizione alla newsletter
+Normal,Normale
+Normal or compact for reCAPTCHA v2 Checkbox.,Normale o compatta per reCAPTCHA v2 con casella.
+"One exact IPv4 or IPv6 address per line. Uses the server-observed address; configure trusted proxies at the server, never trust arbitrary forwarded headers.","Un indirizzo IPv4 o IPv6 esatto per riga. Usa l’indirizzo rilevato dal server; configura i proxy attendibili sul server, senza fidarti di intestazioni arbitrarie."
+One form selector per line. Selectors render widgets; also configure the matching request paths to enforce protection. AJAX clients may use X-ReCaptcha.,Un selettore di modulo per riga. I selettori mostrano i widget; configura anche i percorsi corrispondenti per applicare la protezione. I client AJAX possono usare X-ReCaptcha.
+One relative request path per line; * is a wildcard. GraphQL paths apply to mutations only. URL protection is enforced on the server.,Un percorso relativo per riga; * è un carattere jolly. I percorsi GraphQL si applicano solo alle mutazioni. La protezione è applicata sul server.
+"Open SMCstylus Tools > Google Captcha > Settings. Choose the required Default, Website or Store View scope. Configure the matching Google site and secret keys, select forms, save, then enable protection. Remove overlapping CAPTCHA protection before enabling this module. Test a real submission for every enabled form.","Apri SMCstylus Tools > Google Captcha > Settings e scegli Default, Website o Store View. Configura le chiavi Google adatte, seleziona i moduli, salva e attiva. Rimuovi protezioni CAPTCHA sovrapposte e prova ogni modulo."
+Performance,Prestazioni
+Place order,Invia ordine
+Plain text shown when verification fails.,Testo semplice mostrato quando la verifica fallisce.
+Product reviews,Recensioni prodotti
+Protected forms,Moduli protetti
+Reset password,Reimposta password
+SMCstylus Google Captcha,SMCstylus Google Captcha
+SMCstylus Google Captcha - About,SMCstylus Google Captcha - About
+SMCstylus Google Captcha - Help,SMCstylus Google Captcha - Help
+Scoped configuration,Configurazione per ambito
+Secret key (v2),Chiave segreta (v2)
+Secret key (v3),Chiave segreta (v3)
+Security and failures,Sicurezza ed errori
+"Select login, registration, forgot password, reset password, account changes, newsletter, contact, reviews, checkout, email a friend and wishlist sharing. Native Magento reCAPTCHA modules provide the corresponding forms and API hooks. Install and enable the optional SendFriend and Wishlist reCAPTCHA modules before selecting those forms.","Seleziona accesso, registrazione, recupero/reimpostazione password, account, newsletter, contatto, recensioni, checkout, invio a un amico e condivisione lista. I moduli reCAPTCHA nativi verificano moduli/API. Attiva i moduli opzionali SendFriend e Wishlist prima di selezionarli."
+Server verification,Verifica sul server
+Setup,Configurazione
+Share wishlist,Condividi lista desideri
+Shown when verification cannot be completed.,Mostrato quando non è possibile completare la verifica.
+Site key (v2),Chiave del sito (v2)
+Site key (v3),Chiave del sito (v3)
+Standard forms,Moduli standard
+"Store View settings, guests-only protection and exact IPv4/IPv6 exemptions without private data in page cache.","Impostazioni per vista negozio, protezione ospiti ed eccezioni IPv4/IPv6 esatte senza dati privati nella cache delle pagine."
+Technical failure message,Messaggio di errore tecnico
+The Google badge remains visible.,Il badge Google rimane visibile.
+The score must be between 0 and 1.,Il punteggio deve essere compreso tra 0 e 1.
+"The server verifies the exact hostname from the configured secure store URL, token age, success and absence of errors. v3 also requires the expected action and minimum score. Requests without a valid token are rejected. Google quota errors are rejected even when success is true. Connections time out after two seconds and verification after five seconds. Tokens and secrets are not logged.","Il server verifica il dominio esatto dell’URL sicuro, l’età del token, il successo e l’assenza di errori. v3 verifica anche azione e punteggio. Token non validi ed errori di quota sono respinti anche con success=true. Limiti: connessione due secondi, verifica cinque. Token e segreti non sono registrati nei log."
+Theme compatibility,Compatibilità dei temi
+Three CAPTCHA types,Tre tipi di CAPTCHA
+Troubleshooting,Risoluzione dei problemi
+Use a matching key type from Google Cloud reCAPTCHA.,Usa il tipo di chiave corrispondente di Google Cloud reCAPTCHA.
+"Use relative request paths, optionally with a wildcard.","Usa percorsi relativi, eventualmente con un carattere jolly."
+Verification failed. Please try again.,Verifica non riuscita. Riprova.
+Verification is temporarily unavailable. Please try again.,Verifica temporaneamente non disponibile. Riprova.
+Versions and score,Versioni e punteggio
+"Widgets load only on pages containing protected forms. The Google script is loaded asynchronously once per page, and custom forms are discovered with a MutationObserver instead of polling. Public pages remain cacheable. A private eligibility request runs only when exemptions are configured. Google network and challenge time remain outside the module control.",I widget si caricano sulle pagine con moduli protetti. Lo script Google si carica una volta in modo asincrono. MutationObserver rileva moduli dinamici senza polling. Le pagine restano memorizzabili in cache; la richiesta privata di idoneità viene eseguita solo con esenzioni. La latenza Google è esterna al modulo.
+reCAPTCHA v2 Checkbox,reCAPTCHA v2 Checkbox
+reCAPTCHA v2 Invisible,reCAPTCHA v2 Invisible
+reCAPTCHA v3,reCAPTCHA v3
+"v2 Checkbox displays a challenge control. v2 Invisible challenges suspicious requests. v3 scores submissions without an interactive challenge. Start with 0.5, then tune from real traffic. Staging scores may not represent production. Tokens are created for the submitted action and must be used once within two minutes.",v2 con casella mostra un controllo; v2 invisibile può chiedere una verifica; v3 assegna un punteggio senza sfida interattiva. Parti da 0.5 e adatta al traffico reale; i punteggi di test possono variare. I token sono legati all’azione e utilizzabili una sola volta entro due minuti.
+"v2 Checkbox, v2 Invisible and v3, with language, theme and badge position controls.","v2 con casella, v2 invisibile e v3, con lingua, tema e posizione del badge."
+Blog comments and replies,Commenti e risposte del blog
+"reCAPTCHA verification failed on localhost. Check that this hostname is authorized in Google reCAPTCHA or configure a dedicated development key, then try again.","La verifica reCAPTCHA su localhost non è riuscita. Verifica che questo dominio sia autorizzato in Google reCAPTCHA o configura una chiave dedicata allo sviluppo, quindi riprova."
+Local development: Google reCAPTCHA requires a key authorized for this hostname.,Sviluppo locale: Google reCAPTCHA richiede una chiave autorizzata per questo dominio.
+Localhost keys,Chiavi per localhost
+"Used automatically only on localhost, its subdomains and loopback addresses. Authorize the hostname in Google. Production keys are never used as a fallback. Match the selected Captcha version.","Usate automaticamente solo su localhost, i suoi sottodomini e gli indirizzi di loopback. Autorizza il dominio in Google. Le chiavi di produzione non vengono mai usate come riserva. Rispetta la versione Captcha selezionata."
+"Non-production environment detected. Disable Google Captcha if you are not testing protection. For reCAPTCHA tests, use dedicated keys authorized for this hostname.","Rilevato un ambiente non di produzione. Disattiva Google Captcha se non stai testando la protezione. Per i test reCAPTCHA, usa chiavi dedicate autorizzate per questo dominio."
+Localhost and loopback stores use only the separate Localhost keys. Missing local keys never fall back to production keys: a local robot error indicator and specific message replace the unavailable widget. The settings warning is shown in Magento developer/default modes or on local hosts. It never disables protection automatically.,I negozi localhost e di loopback usano solo le chiavi locali separate. Senza di esse non vengono usate le chiavi di produzione: un indicatore locale con robot e un messaggio specifico sostituiscono il widget non disponibile. L’avviso appare nelle modalità Magento developer/default o sugli host locali. Non disattiva mai automaticamente la protezione.
+"Select Blog comments and replies to protect Blog on Steroids native AJAX comments. Closed comments load no blog widget. Likes, view counters and Disqus are not intercepted. The adapter supports the current RequireJS blog frontend; a separate Hyva blog frontend needs its own acceptance test.","Seleziona Commenti e risposte del blog per proteggere i commenti AJAX nativi di Blog on Steroids. Con commenti chiusi non viene caricato alcun widget per il blog. Mi piace, contatori di visualizzazioni e Disqus non vengono intercettati. L’adattatore supporta l’attuale frontend RequireJS; un frontend Hyva separato richiede un proprio test di accettazione."
+"Google Captcha","Google Captcha"

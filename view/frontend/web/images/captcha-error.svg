@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+<!--
+ * SMCstylus Google Captcha – local error indicator.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-google-captcha
+-->
+<g stroke="#a14317" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 8v6m-4-6h8M10 24H6v10h4m28-10h4v10h-4"/>
+<rect x="10" y="14" width="28" height="28" rx="6" fill="#fff7ed"/>
+<path d="m16 23 5 5m0-5-5 5m11-5 5 5m0-5-5 5m-12 8h8"/>
+</g></svg>

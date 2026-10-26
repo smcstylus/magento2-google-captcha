@@ -1,0 +1,112 @@
+Appearance and language,Appearance and language
+"Authenticated customers are exempt. Guest carts remain protected, even when a customer owns another session.","Authenticated customers are exempt. Guest carts remain protected, even when a customer owns another session."
+Badge position,Badge position
+Badge theme,Badge theme
+Bottom left,Bottom left
+Bottom right,Bottom right
+Captcha version,Captcha version
+"Check key type, domain authorization, scope and browser CSP/network errors. Verify Google Cloud project ownership, billing and quota. A misconfigured key or unavailable Google service blocks protected actions. To recover, disable smc_google_captcha/general/enabled with bin/magento config:set and clean the config and full_page caches. Magento admin login is not modified.","Check key type, domain authorization, scope and browser CSP/network errors. Verify Google Cloud project ownership, billing and quota. A misconfigured key or unavailable Google service blocks protected actions. To recover, disable smc_google_captcha/general/enabled with bin/magento config:set and clean the config and full_page caches. Magento admin login is not modified."
+Checkbox size,Checkbox size
+Checkout and retries,Checkout and retries
+Checkout uses native Magento reCAPTCHA integration and X-ReCaptcha. Both payment-information and direct cart-order APIs are checked. Each retry requires a fresh token. Customer authentication popups use the native AJAX integration. Custom checkout implementations must preserve the native integration or provide their own adapter.,Checkout uses native Magento reCAPTCHA integration and X-ReCaptcha. Both payment-information and direct cart-order APIs are checked. Each retry requires a fresh token. Customer authentication popups use the native AJAX integration. Custom checkout implementations must preserve the native integration or provide their own adapter.
+"Checks success, errors, hostname, token age and v3 action and score. Google outages and quota errors fail closed.","Checks success, errors, hostname, token age and v3 action and score. Google outages and quota errors fail closed."
+"Choose normal or compact checkbox size, light or dark theme and bottom-right, bottom-left or inline badge placement. Leave language empty for automatic selection, or enter a supported Google language code. The Google badge remains visible. Store View configuration can override inherited values.","Choose normal or compact checkbox size, light or dark theme and bottom-right, bottom-left or inline badge placement. Leave language empty for automatic selection, or enter a supported Google language code. The Google badge remains visible. Store View configuration can override inherited values."
+Compact,Compact
+Configuration value is too long.,Configuration value is too long.
+Contact form,Contact form
+"Create and manage keys in Google Cloud reCAPTCHA. Migrated v2/v3 keys continue to work with api.js and siteverify. Select the matching key type and authorize the exact storefront domains. The module stores secret keys encrypted and never returns them to the browser. Cloud-native assessments, Account Defense, Password Defense and Universal keys are separate APIs and are not implemented.","Create and manage keys in Google Cloud reCAPTCHA. Migrated v2/v3 keys continue to work with api.js and siteverify. Select the matching key type and authorize the exact storefront domains. The module stores secret keys encrypted and never returns them to the browser. Cloud-native assessments, Account Defense, Password Defense and Universal keys are separate APIs and are not implemented."
+Custom form CSS selectors,Custom form CSS selectors
+Custom forms and APIs,Custom forms and APIs
+Custom request paths,Custom request paths
+Customer login,Customer login
+Customer registration,Customer registration
+Dark,Dark
+Edit customer account,Edit customer account
+Email a friend,Email a friend
+"Empty means automatic. Examples: en, ro, fr, de, it.","Empty means automatic. Examples: en, ro, fr, de, it."
+Enable Google Captcha,Enable Google Captcha
+Enable only after both keys are configured. Missing keys or Google errors block protected submissions.,Enable only after both keys are configured. Missing keys or Google errors block protected submissions.
+Encrypted at rest; never sent to the browser.,Encrypted at rest; never sent to the browser.
+Enter a Google language code or leave empty.,Enter a Google language code or leave empty.
+Enter one valid IPv4 or IPv6 address per line.,Enter one valid IPv4 or IPv6 address per line.
+"Enter relative request paths, one per line, with optional * wildcards. Enter form CSS selectors separately to render widgets on custom forms, including dynamically inserted forms. Both the selector and server route must match. AJAX clients must submit g-recaptcha-response or X-ReCaptcha. The action for custom requests is smc_custom. GraphQL URL rules cover mutations, not catalog queries. Each protected mutation requires its own token.","Enter relative request paths, one per line, with optional * wildcards. Enter form CSS selectors separately to render widgets on custom forms, including dynamically inserted forms. Both the selector and server route must match. AJAX clients must submit g-recaptcha-response or X-ReCaptcha. The action for custom requests is smc_custom. GraphQL URL rules cover mutations, not catalog queries. Each protected mutation requires its own token."
+Error message,Error message
+Forgot password,Forgot password
+Forms and checkout,Forms and checkout
+From 0 to 1. Google recommends starting at 0.5 and tuning with real traffic.,From 0 to 1. Google recommends starting at 0.5 and tuning with real traffic.
+General settings,General settings
+Google Captcha,Google Captcha
+Google Cloud and keys,Google Cloud and keys
+Google documentation,Google documentation
+"Google reCAPTCHA protection for Magento forms, checkout and custom endpoints.","Google reCAPTCHA protection for Magento forms, checkout and custom endpoints."
+Google reCAPTCHA settings,Google reCAPTCHA settings
+Guests and IP exemptions,Guests and IP exemptions
+Guests only,Guests only
+Guests only exempts authenticated customers. Exact IPv4 and IPv6 addresses can be allowlisted. Do not allowlist a proxy address shared by all visitors. Client-supplied forwarded headers are not a trusted source of identity. A private no-store request resolves UI exemptions; server verification always makes its own decision.,Guests only exempts authenticated customers. Exact IPv4 and IPv6 addresses can be allowlisted. Do not allowlist a proxy address shared by all visitors. Client-supplied forwarded headers are not a trusted source of identity. A private no-store request resolves UI exemptions; server verification always makes its own decision.
+IP whitelist,IP whitelist
+"Implementation reviewed against Google documentation on 2026-10-26: server verification, v3 actions and scores, invisible widgets, asynchronous loading, Classic key migration and quota failure behavior. Recheck Google documentation and billing before production rollout.","Implementation reviewed against Google documentation on 2026-10-26: server verification, v3 actions and scores, invisible widgets, asynchronous loading, Classic key migration and quota failure behavior. Recheck Google documentation and billing before production rollout."
+"Includes Magento RequireJS/Knockout and Hyva Theme renderers. Hyva Checkout uses its validation API and a server-side Main::placeOrder guard. Verification creates a short-lived, single-use approval bound to the current checkout session and quote. Direct APIs remain protected independently. Hyva adapters have contract tests; a complete Hyva installation must be acceptance-tested before production. Headless clients must generate fresh tokens with the documented action names.","Includes Magento RequireJS/Knockout and Hyva Theme renderers. Hyva Checkout uses its validation API and a server-side Main::placeOrder guard. Verification creates a short-lived, single-use approval bound to the current checkout session and quote. Direct APIs remain protected independently. Hyva adapters have contract tests; a complete Hyva installation must be acceptance-tested before production. Headless clients must generate fresh tokens with the documented action names."
+Includes native checkout and API validation. Other extensions need a matching custom route and frontend integration.,Includes native checkout and API validation. Other extensions need a matching custom route and frontend integration.
+Inline,Inline
+Invalid configuration value.,Invalid configuration value.
+Invalid protected form.,Invalid protected form.
+Language,Language
+Light,Light
+Minimum v3 score,Minimum v3 score
+"Native Magento validation for customer forms, newsletter, contact, reviews and order placement, plus custom routes and selectors.","Native Magento validation for customer forms, newsletter, contact, reviews and order placement, plus custom routes and selectors."
+Newsletter subscription,Newsletter subscription
+Normal,Normal
+Normal or compact for reCAPTCHA v2 Checkbox.,Normal or compact for reCAPTCHA v2 Checkbox.
+"One exact IPv4 or IPv6 address per line. Uses the server-observed address; configure trusted proxies at the server, never trust arbitrary forwarded headers.","One exact IPv4 or IPv6 address per line. Uses the server-observed address; configure trusted proxies at the server, never trust arbitrary forwarded headers."
+One form selector per line. Selectors render widgets; also configure the matching request paths to enforce protection. AJAX clients may use X-ReCaptcha.,One form selector per line. Selectors render widgets; also configure the matching request paths to enforce protection. AJAX clients may use X-ReCaptcha.
+One relative request path per line; * is a wildcard. GraphQL paths apply to mutations only. URL protection is enforced on the server.,One relative request path per line; * is a wildcard. GraphQL paths apply to mutations only. URL protection is enforced on the server.
+"Open SMCstylus Tools > Google Captcha > Settings. Choose the required Default, Website or Store View scope. Configure the matching Google site and secret keys, select forms, save, then enable protection. Remove overlapping CAPTCHA protection before enabling this module. Test a real submission for every enabled form.","Open SMCstylus Tools > Google Captcha > Settings. Choose the required Default, Website or Store View scope. Configure the matching Google site and secret keys, select forms, save, then enable protection. Remove overlapping CAPTCHA protection before enabling this module. Test a real submission for every enabled form."
+Performance,Performance
+Place order,Place order
+Plain text shown when verification fails.,Plain text shown when verification fails.
+Product reviews,Product reviews
+Protected forms,Protected forms
+Reset password,Reset password
+SMCstylus Google Captcha,SMCstylus Google Captcha
+SMCstylus Google Captcha - About,SMCstylus Google Captcha - About
+SMCstylus Google Captcha - Help,SMCstylus Google Captcha - Help
+Scoped configuration,Scoped configuration
+Secret key (v2),Secret key (v2)
+Secret key (v3),Secret key (v3)
+Security and failures,Security and failures
+"Select login, registration, forgot password, reset password, account changes, newsletter, contact, reviews, checkout, email a friend and wishlist sharing. Native Magento reCAPTCHA modules provide the corresponding forms and API hooks. Install and enable the optional SendFriend and Wishlist reCAPTCHA modules before selecting those forms.","Select login, registration, forgot password, reset password, account changes, newsletter, contact, reviews, checkout, email a friend and wishlist sharing. Native Magento reCAPTCHA modules provide the corresponding forms and API hooks. Install and enable the optional SendFriend and Wishlist reCAPTCHA modules before selecting those forms."
+Server verification,Server verification
+Setup,Setup
+Share wishlist,Share wishlist
+Shown when verification cannot be completed.,Shown when verification cannot be completed.
+Site key (v2),Site key (v2)
+Site key (v3),Site key (v3)
+Standard forms,Standard forms
+"Store View settings, guests-only protection and exact IPv4/IPv6 exemptions without private data in page cache.","Store View settings, guests-only protection and exact IPv4/IPv6 exemptions without private data in page cache."
+Technical failure message,Technical failure message
+The Google badge remains visible.,The Google badge remains visible.
+The score must be between 0 and 1.,The score must be between 0 and 1.
+"The server verifies the exact hostname from the configured secure store URL, token age, success and absence of errors. v3 also requires the expected action and minimum score. Requests without a valid token are rejected. Google quota errors are rejected even when success is true. Connections time out after two seconds and verification after five seconds. Tokens and secrets are not logged.","The server verifies the exact hostname from the configured secure store URL, token age, success and absence of errors. v3 also requires the expected action and minimum score. Requests without a valid token are rejected. Google quota errors are rejected even when success is true. Connections time out after two seconds and verification after five seconds. Tokens and secrets are not logged."
+Theme compatibility,Theme compatibility
+Three CAPTCHA types,Three CAPTCHA types
+Troubleshooting,Troubleshooting
+Use a matching key type from Google Cloud reCAPTCHA.,Use a matching key type from Google Cloud reCAPTCHA.
+"Use relative request paths, optionally with a wildcard.","Use relative request paths, optionally with a wildcard."
+Verification failed. Please try again.,Verification failed. Please try again.
+Verification is temporarily unavailable. Please try again.,Verification is temporarily unavailable. Please try again.
+Versions and score,Versions and score
+"Widgets load only on pages containing protected forms. The Google script is loaded asynchronously once per page, and custom forms are discovered with a MutationObserver instead of polling. Public pages remain cacheable. A private eligibility request runs only when exemptions are configured. Google network and challenge time remain outside the module control.","Widgets load only on pages containing protected forms. The Google script is loaded asynchronously once per page, and custom forms are discovered with a MutationObserver instead of polling. Public pages remain cacheable. A private eligibility request runs only when exemptions are configured. Google network and challenge time remain outside the module control."
+reCAPTCHA v2 Checkbox,reCAPTCHA v2 Checkbox
+reCAPTCHA v2 Invisible,reCAPTCHA v2 Invisible
+reCAPTCHA v3,reCAPTCHA v3
+"v2 Checkbox displays a challenge control. v2 Invisible challenges suspicious requests. v3 scores submissions without an interactive challenge. Start with 0.5, then tune from real traffic. Staging scores may not represent production. Tokens are created for the submitted action and must be used once within two minutes.","v2 Checkbox displays a challenge control. v2 Invisible challenges suspicious requests. v3 scores submissions without an interactive challenge. Start with 0.5, then tune from real traffic. Staging scores may not represent production. Tokens are created for the submitted action and must be used once within two minutes."
+"v2 Checkbox, v2 Invisible and v3, with language, theme and badge position controls.","v2 Checkbox, v2 Invisible and v3, with language, theme and badge position controls."
+Blog comments and replies,Blog comments and replies
+"reCAPTCHA verification failed on localhost. Check that this hostname is authorized in Google reCAPTCHA or configure a dedicated development key, then try again.","reCAPTCHA verification failed on localhost. Check that this hostname is authorized in Google reCAPTCHA or configure a dedicated development key, then try again."
+Local development: Google reCAPTCHA requires a key authorized for this hostname.,Local development: Google reCAPTCHA requires a key authorized for this hostname.
+Localhost keys,Localhost keys
+"Used automatically only on localhost, its subdomains and loopback addresses. Authorize the hostname in Google. Production keys are never used as a fallback. Match the selected Captcha version.","Used automatically only on localhost, its subdomains and loopback addresses. Authorize the hostname in Google. Production keys are never used as a fallback. Match the selected Captcha version."
+"Non-production environment detected. Disable Google Captcha if you are not testing protection. For reCAPTCHA tests, use dedicated keys authorized for this hostname.","Non-production environment detected. Disable Google Captcha if you are not testing protection. For reCAPTCHA tests, use dedicated keys authorized for this hostname."
+Localhost and loopback stores use only the separate Localhost keys. Missing local keys never fall back to production keys: a local robot error indicator and specific message replace the unavailable widget. The settings warning is shown in Magento developer/default modes or on local hosts. It never disables protection automatically.,Localhost and loopback stores use only the separate Localhost keys. Missing local keys never fall back to production keys: a local robot error indicator and specific message replace the unavailable widget. The settings warning is shown in Magento developer/default modes or on local hosts. It never disables protection automatically.
+"Select Blog comments and replies to protect Blog on Steroids native AJAX comments. Closed comments load no blog widget. Likes, view counters and Disqus are not intercepted. The adapter supports the current RequireJS blog frontend; a separate Hyva blog frontend needs its own acceptance test.","Select Blog comments and replies to protect Blog on Steroids native AJAX comments. Closed comments load no blog widget. Likes, view counters and Disqus are not intercepted. The adapter supports the current RequireJS blog frontend; a separate Hyva blog frontend needs its own acceptance test."
+"Google Captcha","Google Captcha"

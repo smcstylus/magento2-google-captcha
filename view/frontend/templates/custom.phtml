@@ -1,0 +1,17 @@
+<?php
+/**
+ * SMCstylus Google Captcha – Magento widget configuration.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-google-captcha
+ */
+/** @var \SMCstylus\GoogleCaptcha\Block\CustomForms $block */
+$settings = $block->settings();
+?>
+<?php if ($settings): ?>
+<script type="text/x-magento-init">
+<?= /* @noEscape */ json_encode(['*' => ['SMCstylus_GoogleCaptcha/js/custom' => $settings]], JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?>
+</script>
+<?php endif; ?>

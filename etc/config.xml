@@ -1,0 +1,31 @@
+<?xml version="1.0" ?>
+<!--
+ * SMCstylus Google Captcha – etc/config.xml.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-google-captcha
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <smc_google_captcha>
+            <general>
+                <enabled>0</enabled>
+                <guests_only>0</guests_only>
+            </general>
+            <setup>
+                <type>recaptcha_v3</type>
+                <size>normal</size>
+                <technical_message>Verification is temporarily unavailable. Please try again.</technical_message>
+                <score>0.5</score>
+                <theme>light</theme>
+                <badge>bottomright</badge>
+                <error_message>Verification failed. Please try again.</error_message>
+            </setup>
+            <forms>
+                <selected>customer_login,customer_create,customer_forgot_password,customer_reset_password,customer_edit,newsletter,contact,product_review,place_order,blog_comments</selected>
+            </forms>
+        </smc_google_captcha>
+    </default>
+</config>

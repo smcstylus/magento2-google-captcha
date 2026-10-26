@@ -1,0 +1,42 @@
+<?xml version="1.0" ?>
+<!--
+ * SMCstylus Google Captcha – etc/di.xml.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-google-captcha
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\ReCaptchaFrontendUi\Model\CaptchaTypeResolver">
+        <plugin name="smc_google_captcha_nativeconfig" type="SMCstylus\GoogleCaptcha\Plugin\NativeConfig" sortOrder="-1000"/>
+    </type>
+    <type name="Magento\ReCaptchaUi\Model\IsCaptchaEnabled">
+        <plugin name="smc_google_captcha_nativeconfig" type="SMCstylus\GoogleCaptcha\Plugin\NativeConfig" sortOrder="-1000"/>
+    </type>
+    <type name="Magento\ReCaptchaUi\Model\UiConfigResolver">
+        <plugin name="smc_google_captcha_nativeconfig" type="SMCstylus\GoogleCaptcha\Plugin\NativeConfig" sortOrder="-1000"/>
+    </type>
+    <type name="Magento\ReCaptchaUi\Model\ValidationConfigResolver">
+        <plugin name="smc_google_captcha_nativeconfig" type="SMCstylus\GoogleCaptcha\Plugin\NativeConfig" sortOrder="-1000"/>
+    </type>
+    <type name="Magento\ReCaptchaValidationApi\Api\ValidatorInterface">
+        <plugin name="smc_google_captcha_nativevalidation" type="SMCstylus\GoogleCaptcha\Plugin\NativeValidation" sortOrder="-1000"/>
+    </type>
+    <type name="Magento\ReCaptchaFrontendUi\Model\ErrorMessageConfig">
+        <plugin name="smc_google_captcha_errormessage" type="SMCstylus\GoogleCaptcha\Plugin\ErrorMessage" sortOrder="-1000"/>
+    </type>
+    <type name="Magento\ReCaptchaWebapiApi\Model\CompositeWebapiValidationConfigProvider">
+        <plugin name="smc_google_captcha_endpoints" type="SMCstylus\GoogleCaptcha\Plugin\WebapiConfig" sortOrder="-1000"/>
+    </type>
+    <type name="Magento\ReCaptchaValidationApi\Model\ValidationErrorMessagesProvider">
+        <arguments>
+            <argument name="errors" xsi:type="array">
+                <item name="smc-verification-failed" xsi:type="string" translatable="true">Verification failed. Please try again.</item>
+            </argument>
+        </arguments>
+    </type>
+    <type name="Magento\ReCaptchaWebapiGraphQl\Plugin\GraphQlValidator">
+        <plugin name="smc_google_captcha_graphql_root" type="SMCstylus\GoogleCaptcha\Plugin\GraphQlRoot" sortOrder="-1000"/>
+    </type>
+</config>

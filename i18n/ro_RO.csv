@@ -1,0 +1,112 @@
+Appearance and language,Aspect și limbă
+"Authenticated customers are exempt. Guest carts remain protected, even when a customer owns another session.",Clienții autentificați sunt exceptați. Coșurile anonime rămân protejate chiar dacă există o altă sesiune de client.
+Badge position,Poziție badge
+Badge theme,Temă badge
+Bottom left,Stânga jos
+Bottom right,Dreapta jos
+Captcha version,Versiune Captcha
+"Check key type, domain authorization, scope and browser CSP/network errors. Verify Google Cloud project ownership, billing and quota. A misconfigured key or unavailable Google service blocks protected actions. To recover, disable smc_google_captcha/general/enabled with bin/magento config:set and clean the config and full_page caches. Magento admin login is not modified.","Verifică tipul cheii, domeniile, domeniul de aplicare și erorile CSP/rețea. Verifică proiectul Google Cloud, facturarea și cota. Configurarea incorectă sau indisponibilitatea Google blochează acțiunile protejate. Pentru recuperare dezactivează smc_google_captcha/general/enabled prin bin/magento config:set și curăță cache-urile config/full_page. Autentificarea admin nu este modificată."
+Checkbox size,Dimensiune casetă
+Checkout and retries,Checkout și reîncercări
+Checkout uses native Magento reCAPTCHA integration and X-ReCaptcha. Both payment-information and direct cart-order APIs are checked. Each retry requires a fresh token. Customer authentication popups use the native AJAX integration. Custom checkout implementations must preserve the native integration or provide their own adapter.,"Checkout-ul folosește integrarea Magento nativă și X-ReCaptcha. Sunt verificate atât payment-information, cât și API-ul direct de plasare a comenzii. Fiecare reîncercare cere token nou. Popupurile de autentificare folosesc integrarea AJAX nativă. Checkout-urile personalizate trebuie să păstreze integrarea sau să ofere un adaptor."
+"Checks success, errors, hostname, token age and v3 action and score. Google outages and quota errors fail closed.","Verifică rezultatul, erorile, domeniul, vârsta tokenului și acțiunea/scorul v3. Indisponibilitatea Google și erorile de cotă blochează cererea."
+"Choose normal or compact checkbox size, light or dark theme and bottom-right, bottom-left or inline badge placement. Leave language empty for automatic selection, or enter a supported Google language code. The Google badge remains visible. Store View configuration can override inherited values.","Alege caseta normală/compactă, tema luminoasă/întunecată și badge-ul dreapta jos, stânga jos sau în formular. Limba goală înseamnă detectare automată. Badge-ul Google rămâne vizibil. Setările Store View pot suprascrie valorile moștenite."
+Compact,Compactă
+Configuration value is too long.,Valoarea configurată este prea lungă.
+Contact form,Formular de contact
+"Create and manage keys in Google Cloud reCAPTCHA. Migrated v2/v3 keys continue to work with api.js and siteverify. Select the matching key type and authorize the exact storefront domains. The module stores secret keys encrypted and never returns them to the browser. Cloud-native assessments, Account Defense, Password Defense and Universal keys are separate APIs and are not implemented.","Cheile se gestionează în Google Cloud reCAPTCHA. Cheile v2/v3 migrate funcționează cu api.js și siteverify. Alege tipul potrivit și autorizează domeniile exacte. Cheile secrete sunt criptate și nu ajung în browser. Cloud-native assessments, Account Defense, Password Defense și cheile Universal nu sunt implementate."
+Custom form CSS selectors,Selectori CSS pentru formulare personalizate
+Custom forms and APIs,Formulare personalizate și API-uri
+Custom request paths,Căi pentru cereri personalizate
+Customer login,Autentificare client
+Customer registration,Înregistrare client
+Dark,Întunecată
+Edit customer account,Modificare cont client
+Email a friend,Trimite unui prieten
+"Empty means automatic. Examples: en, ro, fr, de, it.","Gol înseamnă automat. Exemple: en, ro, fr, de, it."
+Enable Google Captcha,Activează Google Captcha
+Enable only after both keys are configured. Missing keys or Google errors block protected submissions.,Activează numai după configurarea ambelor chei. Cheile lipsă sau erorile Google blochează trimiterile protejate.
+Encrypted at rest; never sent to the browser.,Criptată în baza de date; nu este trimisă în browser.
+Enter a Google language code or leave empty.,Introdu un cod de limbă Google sau lasă gol.
+Enter one valid IPv4 or IPv6 address per line.,Introdu câte o adresă IPv4 sau IPv6 validă pe linie.
+"Enter relative request paths, one per line, with optional * wildcards. Enter form CSS selectors separately to render widgets on custom forms, including dynamically inserted forms. Both the selector and server route must match. AJAX clients must submit g-recaptcha-response or X-ReCaptcha. The action for custom requests is smc_custom. GraphQL URL rules cover mutations, not catalog queries. Each protected mutation requires its own token.","Introdu câte o cale relativă pe linie, opțional cu *. Selectorii CSS separați afișează widgeturi inclusiv în formulare dinamice. Configurează atât selectorul, cât și ruta protejată. AJAX trimite g-recaptcha-response sau X-ReCaptcha, cu acțiunea smc_custom. Regulile GraphQL protejează mutațiile, nu interogările de catalog. Fiecare mutație protejată necesită token propriu."
+Error message,Mesaj de eroare
+Forgot password,Parolă uitată
+Forms and checkout,Formulare și checkout
+From 0 to 1. Google recommends starting at 0.5 and tuning with real traffic.,Între 0 și 1. Google recomandă pornirea de la 0.5 și ajustarea pe trafic real.
+General settings,Setări generale
+Google Captcha,Google Captcha
+Google Cloud and keys,Google Cloud și chei
+Google documentation,Documentație Google
+"Google reCAPTCHA protection for Magento forms, checkout and custom endpoints.","Protecție Google reCAPTCHA pentru formulare Magento, checkout și endpoint-uri personalizate."
+Google reCAPTCHA settings,Setări Google reCAPTCHA
+Guests and IP exemptions,Vizitatori și excepții IP
+Guests only,Doar vizitatori neautentificați
+Guests only exempts authenticated customers. Exact IPv4 and IPv6 addresses can be allowlisted. Do not allowlist a proxy address shared by all visitors. Client-supplied forwarded headers are not a trusted source of identity. A private no-store request resolves UI exemptions; server verification always makes its own decision.,Opțiunea doar vizitatori exceptează clienții autentificați. Poți excepta adrese IPv4/IPv6 exacte. Nu excepta adresa unui proxy comun tuturor vizitatorilor și nu considera de încredere antetele trimise de client. O cerere privată fără cache stabilește afișarea; serverul decide independent la validare.
+IP whitelist,Listă IP exceptate
+"Implementation reviewed against Google documentation on 2026-10-26: server verification, v3 actions and scores, invisible widgets, asynchronous loading, Classic key migration and quota failure behavior. Recheck Google documentation and billing before production rollout.","Documentația Google a fost verificată la 26.10.2026: validare server, acțiuni și scoruri v3, widgeturi invizibile, încărcare asincronă, migrarea cheilor Classic și erori de cotă. Reverifică documentația și facturarea înainte de producție."
+"Includes Magento RequireJS/Knockout and Hyva Theme renderers. Hyva Checkout uses its validation API and a server-side Main::placeOrder guard. Verification creates a short-lived, single-use approval bound to the current checkout session and quote. Direct APIs remain protected independently. Hyva adapters have contract tests; a complete Hyva installation must be acceptance-tested before production. Headless clients must generate fresh tokens with the documented action names.","Sunt incluse integrări Magento RequireJS/Knockout și Hyva Theme. Hyva Checkout folosește API-ul de validare și protecția server Main::placeOrder. Aprobarea este temporară, de unică folosință și legată de sesiune/coș. API-urile directe rămân protejate. Adaptoarele Hyva au teste de contract; verifică o instalare Hyva completă înainte de producție. Clienții headless trebuie să genereze tokenuri proaspete cu acțiunile documentate."
+Includes native checkout and API validation. Other extensions need a matching custom route and frontend integration.,Include checkout-ul nativ și validarea API. Alte extensii necesită o rută personalizată și integrarea în interfață.
+Inline,În formular
+Invalid configuration value.,Valoare de configurare invalidă.
+Invalid protected form.,Formular protejat invalid.
+Language,Limbă
+Light,Luminoasă
+Minimum v3 score,Scor minim v3
+"Native Magento validation for customer forms, newsletter, contact, reviews and order placement, plus custom routes and selectors.","Validare Magento nativă pentru conturi, newsletter, contact, recenzii și comenzi, plus rute și selectori personalizați."
+Newsletter subscription,Abonare newsletter
+Normal,Normală
+Normal or compact for reCAPTCHA v2 Checkbox.,Normală sau compactă pentru reCAPTCHA v2 cu casetă.
+"One exact IPv4 or IPv6 address per line. Uses the server-observed address; configure trusted proxies at the server, never trust arbitrary forwarded headers.","O adresă IPv4 sau IPv6 exactă pe linie. Se folosește adresa observată de server; configurează proxy-urile de încredere pe server, fără antete transmise arbitrar."
+One form selector per line. Selectors render widgets; also configure the matching request paths to enforce protection. AJAX clients may use X-ReCaptcha.,Un selector de formular pe linie. Selectorii afișează widgeturi; configurează și căile corespunzătoare pentru protecție. Clienții AJAX pot folosi X-ReCaptcha.
+One relative request path per line; * is a wildcard. GraphQL paths apply to mutations only. URL protection is enforced on the server.,O cale relativă pe linie; * este wildcard. Căile GraphQL se aplică doar mutațiilor. Protecția URL este impusă pe server.
+"Open SMCstylus Tools > Google Captcha > Settings. Choose the required Default, Website or Store View scope. Configure the matching Google site and secret keys, select forms, save, then enable protection. Remove overlapping CAPTCHA protection before enabling this module. Test a real submission for every enabled form.","Deschide SMCstylus Tools > Google Captcha > Settings și alege domeniul Default, Website sau Store View. Configurează cheile Google potrivite, selectează formularele, salvează și activează protecția. Elimină protecțiile CAPTCHA suprapuse și testează fiecare formular."
+Performance,Performanță
+Place order,Plasare comandă
+Plain text shown when verification fails.,Text simplu afișat când verificarea eșuează.
+Product reviews,Recenzii produse
+Protected forms,Formulare protejate
+Reset password,Resetare parolă
+SMCstylus Google Captcha,SMCstylus Google Captcha
+SMCstylus Google Captcha - About,SMCstylus Google Captcha - About
+SMCstylus Google Captcha - Help,SMCstylus Google Captcha - Help
+Scoped configuration,Configurare pe domeniu de aplicare
+Secret key (v2),Cheie secretă (v2)
+Secret key (v3),Cheie secretă (v3)
+Security and failures,Securitate și erori
+"Select login, registration, forgot password, reset password, account changes, newsletter, contact, reviews, checkout, email a friend and wishlist sharing. Native Magento reCAPTCHA modules provide the corresponding forms and API hooks. Install and enable the optional SendFriend and Wishlist reCAPTCHA modules before selecting those forms.","Selectează autentificarea, înregistrarea, recuperarea/resetarea parolei, editarea contului, newsletter, contact, recenzii, checkout, trimiterea unui prieten și distribuirea listei de dorințe. Modulele reCAPTCHA native oferă validarea formularelor/API. Activează modulele opționale SendFriend și Wishlist înainte de selectarea lor."
+Server verification,Verificare pe server
+Setup,Configurare
+Share wishlist,Distribuie lista de dorințe
+Shown when verification cannot be completed.,Afișat când verificarea nu poate fi finalizată.
+Site key (v2),Cheie publică (v2)
+Site key (v3),Cheie publică (v3)
+Standard forms,Formulare standard
+"Store View settings, guests-only protection and exact IPv4/IPv6 exemptions without private data in page cache.","Setări per Store View, protecție doar pentru vizitatori și excepții IPv4/IPv6 exacte, fără date private în cache-ul paginii."
+Technical failure message,Mesaj pentru eroare tehnică
+The Google badge remains visible.,Badge-ul Google rămâne vizibil.
+The score must be between 0 and 1.,Scorul trebuie să fie între 0 și 1.
+"The server verifies the exact hostname from the configured secure store URL, token age, success and absence of errors. v3 also requires the expected action and minimum score. Requests without a valid token are rejected. Google quota errors are rejected even when success is true. Connections time out after two seconds and verification after five seconds. Tokens and secrets are not logged.","Serverul verifică domeniul exact din URL-ul securizat al magazinului, vârsta tokenului, succesul și absența erorilor. v3 verifică și acțiunea/scorul. Tokenurile invalide și erorile de cotă sunt respinse chiar dacă success este true. Conectarea are limită de două secunde, verificarea de cinci. Tokenurile și cheile nu sunt jurnalizate."
+Theme compatibility,Compatibilitate cu temele
+Three CAPTCHA types,Trei tipuri CAPTCHA
+Troubleshooting,Depanare
+Use a matching key type from Google Cloud reCAPTCHA.,Folosește tipul de cheie corespunzător din Google Cloud reCAPTCHA.
+"Use relative request paths, optionally with a wildcard.","Folosește căi relative, opțional cu un caracter wildcard."
+Verification failed. Please try again.,Verificarea a eșuat. Încearcă din nou.
+Verification is temporarily unavailable. Please try again.,Verificarea este temporar indisponibilă. Încearcă din nou.
+Versions and score,Versiuni și scor
+"Widgets load only on pages containing protected forms. The Google script is loaded asynchronously once per page, and custom forms are discovered with a MutationObserver instead of polling. Public pages remain cacheable. A private eligibility request runs only when exemptions are configured. Google network and challenge time remain outside the module control.","Widgeturile se încarcă doar pe pagini cu formulare protejate. Scriptul Google se încarcă asincron o singură dată. Formularele dinamice sunt detectate prin MutationObserver, fără polling. Paginile rămân cacheabile; cererea privată de eligibilitate rulează numai când există excepții. Latența Google rămâne externă modulului."
+reCAPTCHA v2 Checkbox,reCAPTCHA v2 Checkbox
+reCAPTCHA v2 Invisible,reCAPTCHA v2 Invisible
+reCAPTCHA v3,reCAPTCHA v3
+"v2 Checkbox displays a challenge control. v2 Invisible challenges suspicious requests. v3 scores submissions without an interactive challenge. Start with 0.5, then tune from real traffic. Staging scores may not represent production. Tokens are created for the submitted action and must be used once within two minutes.","v2 cu casetă afișează un control; v2 invizibil poate solicita o provocare; v3 atribuie un scor fără provocare interactivă. Pornește de la 0.5 și ajustează pe trafic real; scorurile staging pot diferi. Tokenurile sunt legate de acțiune, utilizabile o singură dată în două minute."
+"v2 Checkbox, v2 Invisible and v3, with language, theme and badge position controls.","v2 cu casetă, v2 invizibil și v3, cu setări de limbă, temă și poziție badge."
+Blog comments and replies,Comentarii și răspunsuri pe blog
+"reCAPTCHA verification failed on localhost. Check that this hostname is authorized in Google reCAPTCHA or configure a dedicated development key, then try again.","Verificarea reCAPTCHA a eșuat pe localhost. Verifică dacă acest domeniu este autorizat în Google reCAPTCHA sau configurează o cheie dedicată dezvoltării, apoi încearcă din nou."
+Local development: Google reCAPTCHA requires a key authorized for this hostname.,Mediu local: Google reCAPTCHA necesită o cheie autorizată pentru acest domeniu.
+Localhost keys,Chei pentru localhost
+"Used automatically only on localhost, its subdomains and loopback addresses. Authorize the hostname in Google. Production keys are never used as a fallback. Match the selected Captcha version.","Folosite automat doar pe localhost, subdomeniile sale și adresele loopback. Autorizează domeniul în Google. Cheile de producție nu sunt folosite ca rezervă. Respectă versiunea Captcha selectată."
+"Non-production environment detected. Disable Google Captcha if you are not testing protection. For reCAPTCHA tests, use dedicated keys authorized for this hostname.","Mediu non-producție detectat. Dezactivează Google Captcha dacă nu testezi protecția. Pentru teste reCAPTCHA, folosește chei dedicate autorizate pentru acest domeniu."
+Localhost and loopback stores use only the separate Localhost keys. Missing local keys never fall back to production keys: a local robot error indicator and specific message replace the unavailable widget. The settings warning is shown in Magento developer/default modes or on local hosts. It never disables protection automatically.,Magazinele localhost și loopback folosesc doar cheile separate pentru localhost. Lipsa lor nu activează cheile de producție: indicatorul local cu robot și mesajul specific înlocuiesc widgetul indisponibil. Avertismentul din setări apare în modurile Magento developer/default sau pe domenii locale. Nu dezactivează automat protecția.
+"Select Blog comments and replies to protect Blog on Steroids native AJAX comments. Closed comments load no blog widget. Likes, view counters and Disqus are not intercepted. The adapter supports the current RequireJS blog frontend; a separate Hyva blog frontend needs its own acceptance test.","Selectează Comentarii și răspunsuri pe blog pentru a proteja comentariile AJAX native din Blog on Steroids. Comentariile închise nu încarcă un widget pentru blog. Like-urile, contoarele de vizualizări și Disqus nu sunt interceptate. Adaptorul suportă frontendul actual RequireJS al blogului; un frontend Hyva separat necesită propriul test de acceptanță."
+"Google Captcha","Google Captcha"

@@ -1,0 +1,142 @@
+<?xml version="1.0" ?>
+<!--
+ * SMCstylus Google Captcha – etc/adminhtml/system.xml.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-google-captcha
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="smc_google_captcha" translate="label" sortOrder="245" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Google Captcha</label>
+            <tab>smcstylus</tab>
+            <resource>SMCstylus_GoogleCaptcha::config</resource>
+            <group id="general" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>General settings</label>
+                <field id="enabled" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Enable Google Captcha</label>
+                    <comment>Enable only after both keys are configured. Missing keys or Google errors block protected submissions.</comment>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+                <field id="guests_only" translate="label comment" type="select" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Guests only</label>
+                    <comment>Authenticated customers are exempt. Guest carts remain protected, even when a customer owns another session.</comment>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+                <field id="ip_whitelist" translate="label comment" type="textarea" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>IP whitelist</label>
+                    <comment>One exact IPv4 or IPv6 address per line. Uses the server-observed address; configure trusted proxies at the server, never trust arbitrary forwarded headers.</comment>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+            </group>
+            <group id="setup" translate="label" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Google reCAPTCHA settings</label>
+                <field id="type" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Captcha version</label>
+                    <comment>Use a matching key type from Google Cloud reCAPTCHA.</comment>
+                    <source_model>SMCstylus\GoogleCaptcha\Model\Source\Type</source_model>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+                <field id="site_key_v2" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Site key (v2)</label>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+                <field id="secret_key_v2" translate="label comment" type="obscure" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Secret key (v2)</label>
+                    <comment>Encrypted at rest; never sent to the browser.</comment>
+                    <backend_model>Magento\Config\Model\Config\Backend\Encrypted</backend_model>
+                </field>
+                <field id="site_key_v3" translate="label comment" type="text" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Site key (v3)</label>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+                <field id="secret_key_v3" translate="label comment" type="obscure" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Secret key (v3)</label>
+                    <comment>Encrypted at rest; never sent to the browser.</comment>
+                    <backend_model>Magento\Config\Model\Config\Backend\Encrypted</backend_model>
+                </field>
+                <field id="score" translate="label comment" type="text" sortOrder="60" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Minimum v3 score</label>
+                    <comment>From 0 to 1. Google recommends starting at 0.5 and tuning with real traffic.</comment>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                    <validate>required-entry validate-number validate-number-range number-range-0-1</validate>
+                </field>
+                <field id="size" translate="label comment" type="select" sortOrder="65" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Checkbox size</label>
+                    <comment>Normal or compact for reCAPTCHA v2 Checkbox.</comment>
+                    <source_model>Magento\ReCaptchaVersion2Checkbox\Model\OptionSource\Size</source_model>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+                <field id="technical_message" translate="label comment" type="textarea" sortOrder="85" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Technical failure message</label>
+                    <comment>Shown when verification cannot be completed.</comment>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+                <field id="error_message" translate="label comment" type="textarea" sortOrder="70" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Error message</label>
+                    <comment>Plain text shown when verification fails.</comment>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+                <field id="language" translate="label comment" type="text" sortOrder="80" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Language</label>
+                    <comment>Empty means automatic. Examples: en, ro, fr, de, it.</comment>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+                <field id="theme" translate="label comment" type="select" sortOrder="90" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Badge theme</label>
+                    <source_model>SMCstylus\GoogleCaptcha\Model\Source\Theme</source_model>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+                <field id="badge" translate="label comment" type="select" sortOrder="100" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Badge position</label>
+                    <comment>The Google badge remains visible.</comment>
+                    <source_model>SMCstylus\GoogleCaptcha\Model\Source\Badge</source_model>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+            </group>
+            <group id="development" translate="label comment" sortOrder="25" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Localhost keys</label>
+                <comment>Used automatically only on localhost, its subdomains and loopback addresses. Authorize the hostname in Google. Production keys are never used as a fallback. Match the selected Captcha version.</comment>
+                <field id="site_key_v2" translate="label" type="text" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Site key (v2)</label>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+                <field id="secret_key_v2" translate="label" type="obscure" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Secret key (v2)</label>
+                    <backend_model>Magento\Config\Model\Config\Backend\Encrypted</backend_model>
+                </field>
+                <field id="site_key_v3" translate="label" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Site key (v3)</label>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+                <field id="secret_key_v3" translate="label" type="obscure" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Secret key (v3)</label>
+                    <backend_model>Magento\Config\Model\Config\Backend\Encrypted</backend_model>
+                </field>
+            </group>
+            <group id="forms" translate="label" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Protected forms</label>
+                <field id="selected" translate="label comment" type="multiselect" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Standard forms</label>
+                    <comment>Includes native checkout and API validation. Other extensions need a matching custom route and frontend integration.</comment>
+                    <source_model>SMCstylus\GoogleCaptcha\Model\Source\Forms</source_model>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+                <field id="urls" translate="label comment" type="textarea" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Custom request paths</label>
+                    <comment>One relative request path per line; * is a wildcard. GraphQL paths apply to mutations only. URL protection is enforced on the server.</comment>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+                <field id="selectors" translate="label comment" type="textarea" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Custom form CSS selectors</label>
+                    <comment>One form selector per line. Selectors render widgets; also configure the matching request paths to enforce protection. AJAX clients may use X-ReCaptcha.</comment>
+                    <backend_model>SMCstylus\GoogleCaptcha\Model\Backend\Validated</backend_model>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
