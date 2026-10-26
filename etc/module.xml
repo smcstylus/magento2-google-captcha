@@ -8,7 +8,7 @@
  * @link      https://github.com/smcstylus/magento2-google-captcha
 -->
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
-    <module name="SMCstylus_GoogleCaptcha" setup_version="1.0.1">
+    <module name="SMCstylus_GoogleCaptcha" setup_version="1.0.2">
         <sequence>
             <module name="SMCstylus_MainCore"/>
             <module name="Magento_ReCaptchaCustomer"/>

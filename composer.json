@@ -2,7 +2,7 @@
   "name": "smcstylus/module-google-captcha",
   "description": "Google reCAPTCHA protection for Magento forms, checkout and custom endpoints.",
   "type": "magento2-module",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "license": "MIT",
   "require": {
     "php": ">=8.1 <8.5",
