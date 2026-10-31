@@ -298,13 +298,12 @@ cleanup if no longer needed. Native CAPTCHA settings are retained. No automatic 
 
 ## Links
 
-- [Repository](https://github.com/smcstylus/magento2-google-captcha)
-- [Documentation](https://github.com/smcstylus/magento2-google-captcha#readme)
-- [Changelog](https://github.com/smcstylus/magento2-google-captcha/blob/main/CHANGELOG.md)
-- [Issues](https://github.com/smcstylus/magento2-google-captcha/issues)
+- Repository: <https://github.com/smcstylus/magento2-google-captcha>
+- Changelog: [CHANGELOG.md](CHANGELOG.md)
+- Issues: <https://github.com/smcstylus/magento2-google-captcha/issues>
 
 ## License
 
-[MIT](LICENSE) © Mihai Calin Simion · [simion.mihai.calin@gmail.com](mailto:simion.mihai.calin@gmail.com) · [smcstylus.com](https://smcstylus.com) · [github.com/smcstylus](https://github.com/smcstylus)
+MIT. See [LICENSE](LICENSE), and [NOTICE](NOTICE) for the parts that come from others.
 
-See [NOTICE](NOTICE) for third-party notices.
+© Mihai Calin Simion · [simion.mihai.calin@gmail.com](mailto:simion.mihai.calin@gmail.com) · [smcstylus.com](https://smcstylus.com) · [github.com/smcstylus](https://github.com/smcstylus)
