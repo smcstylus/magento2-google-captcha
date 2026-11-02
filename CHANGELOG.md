@@ -3,6 +3,12 @@
 All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.3] - 2026-11-02
+
+### Fixed
+
+- Site keys and secret keys (live and development): the browser no longer fills them with the administrator's saved login. Needs SMCstylus Main Core 1.21.0.
+
 ## [1.0.2] - 2026-10-26
 
 ### Changed
