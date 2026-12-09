@@ -91,18 +91,25 @@ Website/store overrides, authenticated-customer exemptions and exact IPv4/IPv6 e
 ### Prerequisites
 
 Start with a working Magento installation and its supported PHP/Composer toolchain. Run commands as the Magento
-filesystem owner from the Magento root. Install Main Core first; keep the native Magento reCAPTCHA packages enabled.
+filesystem owner from the Magento root. Composer installs Main Core with the module; keep the native Magento reCAPTCHA packages enabled.
 
 ### Installation
 
-Copy the package contents into `app/code/SMCstylus/GoogleCaptcha`. Do not nest another `GoogleCaptcha` directory
-inside it.
-
 ```sh
+composer require smcstylus/module-google-captcha
 php bin/magento module:enable SMCstylus_GoogleCaptcha
 php bin/magento setup:upgrade --keep-generated
 php bin/magento cache:clean config layout block_html full_page
 ```
+
+<details>
+<summary>Without Composer</summary>
+
+Copy the package contents into `app/code/SMCstylus/GoogleCaptcha`, without nesting another `GoogleCaptcha` directory
+inside it, and [Main Core](https://github.com/smcstylus/magento2-main-core) into `app/code/SMCstylus/MainCore`. Then run the commands above from `module:enable` on,
+enabling `SMCstylus_MainCore` together with the module.
+
+</details>
 
 In production mode, also run your normal deployment steps, including `setup:di:compile` and
 `setup:static-content:deploy` for every deployed theme and locale.
@@ -116,7 +123,7 @@ protected submissions.
 
 ### Update
 
-Replace the package files, run the same upgrade/cache commands, and deploy static content/compiled DI as required by
+`composer update smcstylus/module-google-captcha`, then run the same upgrade/cache commands, and deploy static content/compiled DI as required by
 your Magento mode. Test storefront forms, authentication popups and checkout retries after updating.
 
 ## Features
@@ -301,6 +308,7 @@ cleanup if no longer needed. Native CAPTCHA settings are retained. No automatic 
 - Repository: <https://github.com/smcstylus/magento2-google-captcha>
 - Changelog: [CHANGELOG.md](CHANGELOG.md)
 - Issues: <https://github.com/smcstylus/magento2-google-captcha/issues>
+- Packagist: <https://packagist.org/packages/smcstylus/module-google-captcha>
 
 ## License
 
