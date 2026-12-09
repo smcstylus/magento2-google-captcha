@@ -2,7 +2,7 @@
   "name": "smcstylus/module-google-captcha",
   "description": "Google reCAPTCHA protection for Magento forms, checkout and custom endpoints.",
   "type": "magento2-module",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "license": "MIT",
   "require": {
     "php": ">=8.1 <8.5",
@@ -34,7 +34,7 @@
   },
   "extra": {
     "smcstylus": {
-      "release_date": "2026-11-02",
+      "release_date": "2026-12-09",
       "magento": {
         "min": "2.4.6",
         "maxTested": "2.4.6-p15",
@@ -60,9 +60,10 @@
   },
   "authors": [
     {
-      "name": "Mihai Calin Simion",
-      "email": "simion.mihai.calin@gmail.com",
-      "homepage": "https://smcstylus.com"
+      "name": "Mihai-Călin SIMION",
+      "email": "smcstylus@gmail.com",
+      "homepage": "https://www.smcstylus.com",
+      "role": "Developer"
     }
   ]
 }
